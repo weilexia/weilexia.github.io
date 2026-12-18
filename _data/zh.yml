@@ -66,19 +66,19 @@ experience:
   work_title: "工作经历"
   education_title: "教育经历"
   work:
-    - period: "2023.03 — 至今"
+    - period: "2024.03 — 至今"
       role: "高级后端工程师"
-      org: "某某科技有限公司"
+      org: "Tong Tech Technology Co., Ltd."
       location: "杭州"
       summary: "负责核心交易链路的服务治理与性能优化。"
       highlights:
         - "主导订单服务重构，接口 P99 延迟由 480ms 降至 120ms。"
         - "搭建基于 Kubernetes 的多环境发布流程，发布耗时缩短约 60%。"
       tags: ["Java", "Spring Boot", "Kubernetes", "MySQL"]
-    - period: "2020.07 — 2023.02"
+    - period: "2021.07 — 2024.02"
       role: "后端开发工程师"
-      org: "某某网络科技有限公司"
-      location: "上海"
+      org: "Tong Tech Technology Co., Ltd."
+      location: "北京"
       summary: "参与数据平台建设，负责实时数据接入与查询服务。"
       highlights:
         - "设计并落地实时数据接入链路，日处理消息量提升至亿级。"
