@@ -4,8 +4,8 @@ lang: en
 categories: [Essays]
 tags: [blog, Jekyll]
 description: The first post on this site — where it came from and what I plan to write about.
-permalink: /en/posts/hello-world-en/
-alt_url: /posts/hello-world/
+permalink: /posts/hello-world/
+alt_url: /zh/posts/hello-world/
 ---
 
 Welcome to my personal site.

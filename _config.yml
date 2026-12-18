@@ -1,11 +1,11 @@
 # ==========================================================
 # 站点基础配置
 # ==========================================================
-title: 张三的个人主页
-author: 张三
+title: Zhang San's Personal Site
+author: Zhang San
 email: hello@example.com
 description: >-
-  张三的个人主页与博客：关于我、我的经历、项目与文章。
+  Zhang San's personal site and blog: about me, my experience, projects and writing.
 
 # 部署地址：仓库需改名为 weilexia.github.io（用户站点），才会发布在根路径
 # 访问地址为 https://weilexia.github.io/

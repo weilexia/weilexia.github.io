@@ -3,8 +3,8 @@
 # 字段结构请与 _data/en.yml 保持一致
 # ==========================================================
 html_lang: zh-CN
-home_url: "/"
-blog_url: "/blog/"
+home_url: "/zh/"
+blog_url: "/zh/blog/"
 site_title: "张三 · 个人主页"
 site_description: "张三的个人主页与博客：关于我、我的经历、项目与文章。"
 date_format: "%Y 年 %m 月 %d 日"
@@ -18,7 +18,7 @@ nav:
 
 lang_switch:
   label: "English"
-  url: "/en/"
+  url: "/"
   aria: "切换到英文版"
 
 ui:
@@ -41,7 +41,7 @@ hero:
   avatar: "/assets/images/avatar.svg"
   avatar_alt: "张三的头像"
   primary: { label: "联系我", url: "#contact" }
-  secondary: { label: "阅读文章", url: "/blog/" }
+  secondary: { label: "阅读文章", url: "/zh/blog/" }
   social:
     - { label: "GitHub", url: "https://github.com/weilexia" }
     - { label: "邮箱", url: "mailto:hello@example.com" }

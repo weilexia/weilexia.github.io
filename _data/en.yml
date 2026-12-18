@@ -3,8 +3,8 @@
 # Keep the structure in sync with _data/zh.yml
 # ==========================================================
 html_lang: en
-home_url: "/en/"
-blog_url: "/en/blog/"
+home_url: "/"
+blog_url: "/blog/"
 site_title: "Zhang San · Personal Site"
 site_description: "Zhang San's personal site and blog: about me, my experience, projects and writing."
 date_format: "%B %d, %Y"
@@ -18,7 +18,7 @@ nav:
 
 lang_switch:
   label: "中文"
-  url: "/"
+  url: "/zh/"
   aria: "Switch to the Chinese version"
 
 ui:
@@ -41,7 +41,7 @@ hero:
   avatar: "/assets/images/avatar.svg"
   avatar_alt: "Portrait of Zhang San"
   primary: { label: "Get in touch", url: "#contact" }
-  secondary: { label: "Read the blog", url: "/en/blog/" }
+  secondary: { label: "Read the blog", url: "/blog/" }
   social:
     - { label: "GitHub", url: "https://github.com/weilexia" }
     - { label: "Email", url: "mailto:hello@example.com" }

@@ -4,7 +4,8 @@ lang: zh
 categories: [随笔]
 tags: [博客, Jekyll]
 description: 这是本站的第一篇文章，聊聊这个站点的由来，以及它打算写些什么。
-alt_url: /en/posts/hello-world-en/
+permalink: /zh/posts/hello-world/
+alt_url: /posts/hello-world/
 ---
 
 欢迎来到我的个人站点。

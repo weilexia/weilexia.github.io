@@ -4,7 +4,8 @@ lang: zh
 categories: [技术]
 tags: [Jekyll, GitHub Pages, 静态博客]
 description: 记录一下这个站点的技术选型：为什么是静态站点，为什么是 Jekyll，以及部署到 GitHub Pages 的流程。
-alt_url: /en/posts/why-jekyll-github-pages-en/
+permalink: /zh/posts/why-jekyll-github-pages/
+alt_url: /posts/why-jekyll-github-pages/
 ---
 
 这个站点是用 Jekyll 生成的静态页面，源码放在 GitHub 上，由 GitHub Pages 直接构建和托管。下面是当时的几个考虑。

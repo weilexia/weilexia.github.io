@@ -1,9 +1,9 @@
 {%- if page.lang == 'en' -%}
-  {%- assign zh_url = page.alt_url | default: '/' -%}
+  {%- assign zh_url = page.alt_url | default: '/zh/' -%}
   {%- assign en_url = page.url -%}
 {%- else -%}
   {%- assign zh_url = page.url -%}
-  {%- assign en_url = page.alt_url | default: '/en/' -%}
+  {%- assign en_url = page.alt_url | default: '/' -%}
 {%- endif -%}
 {%- assign page_title = page.title | default: d.site_title -%}
 {%- if page.title and page.title != d.site_title -%}
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="alternate" hreflang="zh-CN" href="{{ zh_url | absolute_url }}">
 <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ zh_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
 {%- seo title=false -%}
 <script>
   // 在首屏渲染前确定主题，避免深色模式下闪烁
