@@ -110,7 +110,7 @@ projects:
     - name: "Personal Blog"
       description: "The site you are looking at: a bilingual personal homepage and blog built with Jekyll, hosted on GitHub Pages with no build server."
       tech: ["Jekyll", "Liquid", "CSS"]
-      url: "https://github.com/weilexia/Personal-Blog"
+      url: "https://github.com/weilexia/weilexia.github.io"
       link_label: "Source code"
     - name: "LiteTask"
       description: "A minimal command-line task manager with natural language parsing and local data sync."

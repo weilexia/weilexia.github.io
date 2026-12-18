@@ -7,11 +7,11 @@ email: hello@example.com
 description: >-
   张三的个人主页与博客：关于我、我的经历、项目与文章。
 
-# 部署地址：仓库 weilexia/Personal-Blog 属于「项目站点」
-# 访问地址为 https://weilexia.github.io/Personal-Blog/
-# 若使用自定义域名，把 baseurl 改为 ""，并在仓库根目录添加 CNAME 文件
+# 部署地址：仓库需改名为 weilexia.github.io（用户站点），才会发布在根路径
+# 访问地址为 https://weilexia.github.io/
+# 若改回项目站点（如 Personal-Blog），baseurl 需填 "/仓库名"；使用自定义域名则留空并添加 CNAME 文件
 url: "https://weilexia.github.io"
-baseurl: "/Personal-Blog"
+baseurl: ""
 
 # 社交账号（用于 SEO 与结构化数据，可按需增删）
 github_username: weilexia

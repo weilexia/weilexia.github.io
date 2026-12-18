@@ -110,7 +110,7 @@ projects:
     - name: "Personal Blog"
       description: "你正在看的这个站点：基于 Jekyll 的中英双语个人主页与博客，无需构建服务器，由 GitHub Pages 直接托管。"
       tech: ["Jekyll", "Liquid", "CSS"]
-      url: "https://github.com/weilexia/Personal-Blog"
+      url: "https://github.com/weilexia/weilexia.github.io"
       link_label: "查看源码"
     - name: "LiteTask"
       description: "一个极简的命令行任务管理工具，支持自然语言解析与本地数据同步。"
