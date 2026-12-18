@@ -1,11 +1,11 @@
 # ==========================================================
 # 站点基础配置
 # ==========================================================
-title: Zhang San's Personal Site
-author: Zhang San
-email: hello@example.com
+title: Weile xia's Personal Site
+author: Weile Xia
+email: summerMiniJoy@gmail.com
 description: >-
-  Zhang San's personal site and blog: about me, my experience, projects and writing.
+  Weile Xia's personal site and blog: about me, my experience, projects and writing.
 
 # 部署地址：仓库需改名为 weilexia.github.io（用户站点），才会发布在根路径
 # 访问地址为 https://weilexia.github.io/
