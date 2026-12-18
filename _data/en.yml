@@ -34,12 +34,12 @@ not_found:
 
 hero:
   greeting: "Hi, I'm"
-  name: "Zhang San"
+  name: "Weile Xia"
   role: "Backend Engineer · Indie Maker"
   tagline: "Ten years of writing code, and I still enjoy making complex things simple. Outside of work I tinker with open source, write about what I learn, and take photos now and then."
   location: "Hangzhou, China"
   avatar: "/assets/images/avatar.svg"
-  avatar_alt: "Portrait of Zhang San"
+  avatar_alt: "Portrait of Weile Xia"
   primary: { label: "Get in touch", url: "#contact" }
   secondary: { label: "Read the blog", url: "/blog/" }
   social:

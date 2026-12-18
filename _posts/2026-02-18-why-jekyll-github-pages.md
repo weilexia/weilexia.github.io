@@ -37,12 +37,12 @@ bundle exec jekyll serve
 ```yaml
 # _data/zh.yml
 hero:
-  name: "张三"
+  name: "Weile Xia"
   role: "后端工程师 · 独立开发者"
 
 # _data/en.yml
 hero:
-  name: "Zhang San"
+  name: "Weile Xia"
   role: "Backend Engineer · Indie Maker"
 ```
 

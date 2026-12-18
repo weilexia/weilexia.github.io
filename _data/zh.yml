@@ -5,8 +5,8 @@
 html_lang: zh-CN
 home_url: "/zh/"
 blog_url: "/zh/blog/"
-site_title: "张三 · 个人主页"
-site_description: "张三的个人主页与博客：关于我、我的经历、项目与文章。"
+site_title: "Weile Xia · 个人主页"
+site_description: "Weile Xia 的个人主页与博客：关于我、我的经历、项目与文章。"
 date_format: "%Y 年 %m 月 %d 日"
 
 nav:
@@ -34,12 +34,12 @@ not_found:
 
 hero:
   greeting: "你好，我是"
-  name: "张三"
+  name: "Weile Xia"
   role: "后端工程师 · 独立开发者"
   tagline: "写了十年代码，喜欢把复杂的问题做简单。业余时间折腾开源项目、写技术文章，偶尔也出门拍拍照。"
   location: "中国 · 杭州"
   avatar: "/assets/images/avatar.svg"
-  avatar_alt: "张三的头像"
+  avatar_alt: "Weile Xia 的头像"
   primary: { label: "联系我", url: "#contact" }
   secondary: { label: "阅读文章", url: "/zh/blog/" }
   social:
@@ -52,7 +52,7 @@ about:
   title: "关于我"
   subtitle: "写代码，也写文字"
   paragraphs:
-    - "你好，我是张三，一名有 6 年经验的后端工程师，目前在杭州工作。主要做分布式服务与数据平台相关的事情，习惯用简单、可维护的方式去解决复杂问题。"
+    - "你好，我是 Weile Xia，一名有 6 年经验的后端工程师，目前在杭州工作。主要做分布式服务与数据平台相关的事情，习惯用简单、可维护的方式去解决复杂问题。"
     - "工作之外，我喜欢折腾开源项目，把踩过的坑写成文章，也会在周末拍照、徒步。这个站点就是用来存放这些内容的地方。"
   facts:
     - { label: "所在地", value: "中国 · 杭州" }
@@ -146,4 +146,4 @@ contact:
 footer:
   statement: "本站内容均为原创，转载请注明出处。"
   built_with: "由 Jekyll 构建 · 托管于 GitHub Pages"
-  copyright: "© 2026 张三"
+  copyright: "© 2026 Weile Xia"
