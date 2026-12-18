@@ -36,8 +36,8 @@ hero:
   greeting: "Hi, I'm"
   name: "Weile Xia"
   role: "Backend Engineer · Indie Maker"
-  tagline: "Ten years of writing code, and I still enjoy making complex things simple. Outside of work I tinker with open source, write about what I learn, and take photos now and then."
-  location: "Hangzhou, China"
+  tagline: "5 years of writing code, and I still enjoy making complex things simple. Outside of work I tinker with open source, write about what I learn, and take photos now and then."
+  location: "Bei Jing, China"
   avatar: "/assets/images/avatar.svg"
   avatar_alt: "Portrait of Weile Xia"
   primary: { label: "Get in touch", url: "#contact" }
@@ -52,10 +52,10 @@ about:
   title: "About Me"
   subtitle: "I write code, and I write words"
   paragraphs:
-    - "Hello, I'm Weile Xia, a backend engineer with 6 years of experience, currently based in Hangzhou. I mostly work on distributed services and data platforms, and I like solving complex problems in simple, maintainable ways."
+    - "Hello, I'm Weile Xia, a backend engineer with 5 years of experience, currently based in Bei Jing. I mostly work on distributed services and data platforms, and I like solving complex problems in simple, maintainable ways."
     - "Outside of work I contribute to open source, turn the pitfalls I hit into blog posts, and go hiking or shooting photos on weekends. This site is where all of that lives."
   facts:
-    - { label: "Location", value: "Tianjin, China" }
+    - { label: "Location", value: "Bei Jing, China" }
     - { label: "Experience", value: "5 years" }
     - { label: "Focus", value: "Distributed systems / Data engineering / Developer tools" }
     - { label: "Languages", value: "Chinese / English" }
@@ -85,10 +85,10 @@ experience:
         - "Reworked the query service caching layer, reducing hot-query response time by 45%."
       tags: ["Go", "Kafka", "ClickHouse", "Redis"]
   education:
-    - period: "Sep 2016 — Jun 2020"
-      role: "B.Sc. in Computer Science and Technology"
-      org: "Example University"
-      location: "Hangzhou"
+    - period: "Sep 2017 — Jun 2020"
+      role: "software engineer"
+      org: "tjdz college"
+      location: "Bei Jing"
 
 skills:
   title: "Skills"

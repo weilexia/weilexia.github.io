@@ -36,7 +36,7 @@ hero:
   greeting: "你好，我是"
   name: "Weile Xia"
   role: "后端工程师 · 独立开发者"
-  tagline: "写了十年代码，喜欢把复杂的问题做简单。业余时间折腾开源项目、写技术文章，偶尔也出门拍拍照。"
+  tagline: "写了五年代码，喜欢把复杂的问题做简单。业余时间折腾开源项目、写技术文章，偶尔也出门拍拍照。"
   location: "中国 · 杭州"
   avatar: "/assets/images/avatar.svg"
   avatar_alt: "Weile Xia 的头像"
@@ -44,7 +44,7 @@ hero:
   secondary: { label: "阅读文章", url: "/zh/blog/" }
   social:
     - { label: "GitHub", url: "https://github.com/weilexia" }
-    - { label: "邮箱", url: "mailto:hello@example.com" }
+    - { label: "邮箱", url: "mailto:SummnerMiniJoy@gmail.com" }
     - { label: "掘金", url: "https://juejin.cn/" }
     - { label: "LinkedIn", url: "https://www.linkedin.com/" }
 
@@ -52,11 +52,11 @@ about:
   title: "关于我"
   subtitle: "写代码，也写文字"
   paragraphs:
-    - "你好，我是 Weile Xia，一名有 6 年经验的后端工程师，目前在杭州工作。主要做分布式服务与数据平台相关的事情，习惯用简单、可维护的方式去解决复杂问题。"
+    - "你好，我是 Weile Xia，一名有 5 年经验的后端工程师，目前在北京工作。主要做业务中台与数据平台相关的事情，习惯用简单、可维护的方式去解决复杂问题。"
     - "工作之外，我喜欢折腾开源项目，把踩过的坑写成文章，也会在周末拍照、徒步。这个站点就是用来存放这些内容的地方。"
   facts:
-    - { label: "所在地", value: "中国 · 杭州" }
-    - { label: "工作经验", value: "6 年" }
+    - { label: "所在地", value: "中国 · 北京" }
+    - { label: "工作经验", value: "5 年" }
     - { label: "关注方向", value: "分布式系统 / 数据工程 / 开发者工具" }
     - { label: "语言", value: "中文 / English" }
 
@@ -83,12 +83,12 @@ experience:
       highlights:
         - "设计并落地实时数据接入链路，日处理消息量提升至亿级。"
         - "推动查询服务缓存改造，热点查询响应时间下降 45%。"
-      tags: ["Go", "Kafka", "ClickHouse", "Redis"]
+      tags: ["JAVA", "Golang","PyTorch ","Hadoop", "ClickHouse", "Kubernetes","Infra"]
   education:
-    - period: "2016.09 — 2020.06"
-      role: "计算机科学与技术 · 工学学士"
-      org: "某某大学"
-      location: "杭州"
+    - period: "2017.09 — 2020.06"
+      role: "软件技术"
+      org: "tjdz college"
+      location: "天津"
 
 skills:
   title: "技能"
@@ -108,7 +108,7 @@ projects:
   subtitle: "一些做过与正在做的东西"
   items:
     - name: "Personal Blog"
-      description: "你正在看的这个站点：基于 Jekyll 的中英双语个人主页与博客，无需构建服务器，由 GitHub Pages 直接托管。"
+      description: ""
       tech: ["Jekyll", "Liquid", "CSS"]
       url: "https://github.com/weilexia/weilexia.github.io"
       link_label: "查看源码"
@@ -138,9 +138,9 @@ contact:
   title: "联系方式"
   subtitle: "有想法、合作意向，或者只是想打个招呼，都欢迎找我聊聊。"
   items:
-    - { label: "邮箱", value: "hello@example.com", url: "mailto:hello@example.com" }
+    - { label: "邮箱", value: "summnerminijoy@gmail.com", url: "mailto:summerminijoy@gmail.com" }
     - { label: "GitHub", value: "github.com/weilexia", url: "https://github.com/weilexia" }
-    - { label: "微信", value: "your_wechat_id" }
+    - { label: "微信", value: "Le777666555" }
   note: "邮件一般会在 24 小时内回复。"
 
 footer:
