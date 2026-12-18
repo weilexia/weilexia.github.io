@@ -5,8 +5,8 @@
 html_lang: en
 home_url: "/"
 blog_url: "/blog/"
-site_title: "Zhang San · Personal Site"
-site_description: "Zhang San's personal site and blog: about me, my experience, projects and writing."
+site_title: "Weile Xia · Personal Site"
+site_description: "Weile Xia's personal site and blog: about me, my experience, projects and writing."
 date_format: "%B %d, %Y"
 
 nav:
@@ -44,19 +44,19 @@ hero:
   secondary: { label: "Read the blog", url: "/blog/" }
   social:
     - { label: "GitHub", url: "https://github.com/weilexia" }
-    - { label: "Email", url: "mailto:hello@example.com" }
-    - { label: "Juejin", url: "https://juejin.cn/" }
+    - { label: "Email", url: "mailto:summerMiniJoy@gmail.com" }
+    - { label: "Juejin", url: "https://weilexia.github.io/" }
     - { label: "LinkedIn", url: "https://www.linkedin.com/" }
 
 about:
   title: "About Me"
   subtitle: "I write code, and I write words"
   paragraphs:
-    - "Hello, I'm Zhang San, a backend engineer with 6 years of experience, currently based in Hangzhou. I mostly work on distributed services and data platforms, and I like solving complex problems in simple, maintainable ways."
+    - "Hello, I'm Weile Xia, a backend engineer with 6 years of experience, currently based in Hangzhou. I mostly work on distributed services and data platforms, and I like solving complex problems in simple, maintainable ways."
     - "Outside of work I contribute to open source, turn the pitfalls I hit into blog posts, and go hiking or shooting photos on weekends. This site is where all of that lives."
   facts:
-    - { label: "Location", value: "Hangzhou, China" }
-    - { label: "Experience", value: "6 years" }
+    - { label: "Location", value: "Tianjin, China" }
+    - { label: "Experience", value: "5 years" }
     - { label: "Focus", value: "Distributed systems / Data engineering / Developer tools" }
     - { label: "Languages", value: "Chinese / English" }
 
@@ -66,10 +66,10 @@ experience:
   work_title: "Work"
   education_title: "Education"
   work:
-    - period: "Mar 2023 — Present"
+    - period: "Mar 2021 — Present"
       role: "Senior Backend Engineer"
-      org: "Example Technology Co., Ltd."
-      location: "Hangzhou"
+      org: "Tong Tech Technology Co., Ltd."
+      location: "BeiJing"
       summary: "Service governance and performance optimization for the core transaction pipeline."
       highlights:
         - "Led the order service rewrite, cutting P99 latency from 480ms to 120ms."
@@ -138,12 +138,12 @@ contact:
   title: "Contact"
   subtitle: "Got an idea, a collaboration in mind, or just want to say hi? Feel free to reach out."
   items:
-    - { label: "Email", value: "hello@example.com", url: "mailto:hello@example.com" }
+    - { label: "Email", value: "hello@example.com", url: "mailto:summnerMiniJoy@gmail.com" }
     - { label: "GitHub", value: "github.com/weilexia", url: "https://github.com/weilexia" }
-    - { label: "WeChat", value: "your_wechat_id" }
+    - { label: "WeChat", value: "Le777666555" }
   note: "I usually reply to emails within 24 hours."
 
 footer:
   statement: "All content on this site is original. Please credit the source when reposting."
   built_with: "Built with Jekyll · Hosted on GitHub Pages"
-  copyright: "© 2026 Zhang San"
+  copyright: "© 2026 Weile Xia"
