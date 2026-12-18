@@ -1,0 +1,39 @@
+{%- assign home = d.home_url | relative_url -%}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ home }}">{{ d.hero.name }}<span class="brand-dot">.</span></a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="site-nav" aria-label="{{ d.ui.menu_toggle }}">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <ul class="nav-list">
+        {%- for item in d.nav %}
+        <li><a href="{{ home }}#{{ item.key }}">{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+
+      <div class="nav-actions">
+        <a class="lang-switch"
+           href="{{ page.alt_url | default: d.lang_switch.url | relative_url }}"
+           hreflang="{% if page.lang == 'en' %}zh-CN{% else %}en{% endif %}"
+           aria-label="{{ d.lang_switch.aria }}">{{ d.lang_switch.label }}</a>
+
+        <button class="theme-toggle" id="theme-toggle" type="button"
+                aria-label="{{ d.ui.theme_toggle }}" title="{{ d.ui.theme_toggle }}">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>

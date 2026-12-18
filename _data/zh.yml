@@ -1,0 +1,149 @@
+# ==========================================================
+# 中文内容 —— 以下均为占位内容，替换成你的真实信息即可
+# 字段结构请与 _data/en.yml 保持一致
+# ==========================================================
+html_lang: zh-CN
+home_url: "/"
+blog_url: "/blog/"
+site_title: "张三 · 个人主页"
+site_description: "张三的个人主页与博客：关于我、我的经历、项目与文章。"
+date_format: "%Y 年 %m 月 %d 日"
+
+nav:
+  - { key: "about", label: "关于" }
+  - { key: "experience", label: "经历" }
+  - { key: "projects", label: "项目" }
+  - { key: "blog", label: "文章" }
+  - { key: "contact", label: "联系" }
+
+lang_switch:
+  label: "English"
+  url: "/en/"
+  aria: "切换到英文版"
+
+ui:
+  theme_toggle: "切换深色 / 浅色主题"
+  menu_toggle: "打开导航菜单"
+  back_to_top: "回到顶部"
+  skip_to_content: "跳到主要内容"
+
+not_found:
+  title: "页面不存在"
+  text: "你要找的页面可能已经移动或被删除。"
+  back: "返回首页"
+
+hero:
+  greeting: "你好，我是"
+  name: "张三"
+  role: "后端工程师 · 独立开发者"
+  tagline: "写了十年代码，喜欢把复杂的问题做简单。业余时间折腾开源项目、写技术文章，偶尔也出门拍拍照。"
+  location: "中国 · 杭州"
+  avatar: "/assets/images/avatar.svg"
+  avatar_alt: "张三的头像"
+  primary: { label: "联系我", url: "#contact" }
+  secondary: { label: "阅读文章", url: "/blog/" }
+  social:
+    - { label: "GitHub", url: "https://github.com/weilexia" }
+    - { label: "邮箱", url: "mailto:hello@example.com" }
+    - { label: "掘金", url: "https://juejin.cn/" }
+    - { label: "LinkedIn", url: "https://www.linkedin.com/" }
+
+about:
+  title: "关于我"
+  subtitle: "写代码，也写文字"
+  paragraphs:
+    - "你好，我是张三，一名有 6 年经验的后端工程师，目前在杭州工作。主要做分布式服务与数据平台相关的事情，习惯用简单、可维护的方式去解决复杂问题。"
+    - "工作之外，我喜欢折腾开源项目，把踩过的坑写成文章，也会在周末拍照、徒步。这个站点就是用来存放这些内容的地方。"
+  facts:
+    - { label: "所在地", value: "中国 · 杭州" }
+    - { label: "工作经验", value: "6 年" }
+    - { label: "关注方向", value: "分布式系统 / 数据工程 / 开发者工具" }
+    - { label: "语言", value: "中文 / English" }
+
+experience:
+  title: "经历"
+  subtitle: "工作与教育背景"
+  work_title: "工作经历"
+  education_title: "教育经历"
+  work:
+    - period: "2023.03 — 至今"
+      role: "高级后端工程师"
+      org: "某某科技有限公司"
+      location: "杭州"
+      summary: "负责核心交易链路的服务治理与性能优化。"
+      highlights:
+        - "主导订单服务重构，接口 P99 延迟由 480ms 降至 120ms。"
+        - "搭建基于 Kubernetes 的多环境发布流程，发布耗时缩短约 60%。"
+      tags: ["Java", "Spring Boot", "Kubernetes", "MySQL"]
+    - period: "2020.07 — 2023.02"
+      role: "后端开发工程师"
+      org: "某某网络科技有限公司"
+      location: "上海"
+      summary: "参与数据平台建设，负责实时数据接入与查询服务。"
+      highlights:
+        - "设计并落地实时数据接入链路，日处理消息量提升至亿级。"
+        - "推动查询服务缓存改造，热点查询响应时间下降 45%。"
+      tags: ["Go", "Kafka", "ClickHouse", "Redis"]
+  education:
+    - period: "2016.09 — 2020.06"
+      role: "计算机科学与技术 · 工学学士"
+      org: "某某大学"
+      location: "杭州"
+
+skills:
+  title: "技能"
+  subtitle: "常用的工具与技术栈"
+  groups:
+    - name: "后端"
+      items: ["Java", "Spring Boot", "Go", "Python"]
+    - name: "数据"
+      items: ["MySQL", "Redis", "Kafka", "ClickHouse"]
+    - name: "基础设施"
+      items: ["Docker", "Kubernetes", "Linux", "GitHub Actions"]
+    - name: "前端"
+      items: ["HTML / CSS", "JavaScript", "React"]
+
+projects:
+  title: "项目"
+  subtitle: "一些做过与正在做的东西"
+  items:
+    - name: "Personal Blog"
+      description: "你正在看的这个站点：基于 Jekyll 的中英双语个人主页与博客，无需构建服务器，由 GitHub Pages 直接托管。"
+      tech: ["Jekyll", "Liquid", "CSS"]
+      url: "https://github.com/weilexia/Personal-Blog"
+      link_label: "查看源码"
+    - name: "LiteTask"
+      description: "一个极简的命令行任务管理工具，支持自然语言解析与本地数据同步。"
+      tech: ["Go", "SQLite"]
+      url: "https://github.com/weilexia"
+      link_label: "GitHub"
+    - name: "DataBoard"
+      description: "面向小团队的轻量数据看板，配置即用，支持多种数据源接入。"
+      tech: ["React", "TypeScript", "ClickHouse"]
+      url: "https://github.com/weilexia"
+      link_label: "GitHub"
+
+blog:
+  title: "文章"
+  subtitle: "技术笔记、踩坑记录与一些随想"
+  more: "查看全部文章"
+  list_title: "全部文章"
+  empty: "暂时还没有文章。"
+  read_more: "阅读全文"
+  back: "返回文章列表"
+  tags_label: "标签"
+  other_lang: "本文另有英文版"
+
+contact:
+  title: "联系方式"
+  subtitle: "有想法、合作意向，或者只是想打个招呼，都欢迎找我聊聊。"
+  items:
+    - { label: "邮箱", value: "hello@example.com", url: "mailto:hello@example.com" }
+    - { label: "GitHub", value: "github.com/weilexia", url: "https://github.com/weilexia" }
+    - { label: "微信", value: "your_wechat_id" }
+  note: "邮件一般会在 24 小时内回复。"
+
+footer:
+  statement: "本站内容均为原创，转载请注明出处。"
+  built_with: "由 Jekyll 构建 · 托管于 GitHub Pages"
+  copyright: "© 2026 张三"

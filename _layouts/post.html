@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{%- assign d = site.data[page.lang] -%}
+<article class="post">
+  <header class="post-header container container-narrow">
+    <p class="post-breadcrumb">
+      <a href="{{ d.blog_url | relative_url }}">{{ d.blog.back }}</a>
+    </p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: d.date_format }}</time>
+      {%- if page.categories.size > 0 %}
+      <span class="sep" aria-hidden="true">·</span>
+      <span class="post-category">{{ page.categories | first }}</span>
+      {%- endif %}
+    </p>
+    {%- if page.tags.size > 0 %}
+    <p class="tag-row">
+      {%- for tag in page.tags %}<span class="tag"># {{ tag }}</span>{% endfor %}
+    </p>
+    {%- endif %}
+  </header>
+
+  <div class="post-content container container-narrow">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer container container-narrow">
+    {%- if page.alt_url %}
+    <p class="post-alt">
+      <a href="{{ page.alt_url | relative_url }}">{{ d.blog.other_lang }}</a>
+    </p>
+    {%- endif %}
+    <p class="post-back">
+      <a href="{{ d.blog_url | relative_url }}">{{ d.blog.back }}</a>
+    </p>
+  </footer>
+</article>

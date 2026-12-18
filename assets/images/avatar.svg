@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Avatar placeholder">
+  <defs>
+    <linearGradient id="avatar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe7ff"/>
+      <stop offset="100%" stop-color="#b9cdf7"/>
+    </linearGradient>
+    <clipPath id="avatar-clip">
+      <circle cx="110" cy="110" r="110"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#avatar-clip)">
+    <rect width="220" height="220" fill="url(#avatar-bg)"/>
+    <circle cx="110" cy="92" r="40" fill="#4a72c9"/>
+    <path d="M38 220c6-46 34-70 72-70s66 24 72 70z" fill="#4a72c9"/>
+  </g>
+</svg>

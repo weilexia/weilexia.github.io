@@ -1,0 +1,15 @@
+# Jekyll 生成结果
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# 本地依赖
+.bundle/
+vendor/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,17 @@
+{%- assign lang = page.lang | default: 'zh' -%}
+{%- assign d = site.data[lang] -%}
+<!DOCTYPE html>
+<html lang="{{ d.html_lang }}">
+<head>
+  {%- include head.html -%}
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ d.ui.skip_to_content }}</a>
+  {%- include header.html -%}
+  <main id="main" class="main">
+    {{ content }}
+  </main>
+  {%- include footer.html -%}
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{%- if page.lang == 'en' -%}
+  {%- assign zh_url = page.alt_url | default: '/' -%}
+  {%- assign en_url = page.url -%}
+{%- else -%}
+  {%- assign zh_url = page.url -%}
+  {%- assign en_url = page.alt_url | default: '/en/' -%}
+{%- endif -%}
+{%- assign page_title = page.title | default: d.site_title -%}
+{%- if page.title and page.title != d.site_title -%}
+  {%- assign page_title = page.title | append: ' · ' | append: d.site_title -%}
+{%- endif -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta property="og:title" content="{{ page_title }}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ zh_url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ zh_url | absolute_url }}">
+{%- seo title=false -%}
+<script>
+  // 在首屏渲染前确定主题，避免深色模式下闪烁
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', saved === 'dark' || saved === 'light' ? saved : system);
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>

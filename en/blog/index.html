@@ -1,0 +1,20 @@
+---
+layout: default
+lang: en
+title: Writing
+alt_url: /blog/
+description: All posts: technical notes, postmortems and the occasional essay.
+---
+{%- assign d = site.data[page.lang] -%}
+<section class="page-header">
+  <div class="container container-narrow">
+    <h1 class="page-title">{{ d.blog.list_title }}</h1>
+    <p class="page-subtitle">{{ d.blog.subtitle }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container-narrow">
+    {% include post-list.html %}
+  </div>
+</section>

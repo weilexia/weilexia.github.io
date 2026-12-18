@@ -1,0 +1,234 @@
+---
+layout: default
+---
+{%- comment -%}
+Jekyll 的布局由内向外渲染，default 里的变量在这里还不可用，
+所以每个会用到数据文件的模板都需要自己赋值一次。
+{%- endcomment -%}
+{%- assign d = site.data[page.lang] -%}
+{%- assign home = d.home_url | relative_url -%}
+
+<!-- 顶部个人简介 -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="hero-greeting">{{ d.hero.greeting }}</p>
+      <h1 class="hero-name">{{ d.hero.name }}</h1>
+      <p class="hero-role">{{ d.hero.role }}</p>
+      <p class="hero-tagline">{{ d.hero.tagline }}</p>
+      {%- if d.hero.location %}
+      <p class="hero-location">{{ d.hero.location }}</p>
+      {%- endif %}
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ d.hero.primary.url }}">{{ d.hero.primary.label }}</a>
+        <a class="btn btn-ghost" href="{{ d.hero.secondary.url | relative_url }}">{{ d.hero.secondary.label }}</a>
+      </div>
+
+      <ul class="social-list">
+        {%- for s in d.hero.social %}
+        <li>
+          {%- if s.url contains 'mailto:' -%}
+          <a href="{{ s.url }}">{{ s.label }}</a>
+          {%- else -%}
+          <a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.label }}<span class="arrow" aria-hidden="true">↗</span></a>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+
+    <div class="hero-avatar">
+      <img src="{{ d.hero.avatar | relative_url }}" alt="{{ d.hero.avatar_alt }}" width="220" height="220">
+    </div>
+  </div>
+</section>
+
+<!-- 关于我 -->
+<section class="section" id="about">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.about.title }}</h2>
+      <p class="section-subtitle">{{ d.about.subtitle }}</p>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-text">
+        {%- for p in d.about.paragraphs %}
+        <p>{{ p }}</p>
+        {%- endfor %}
+      </div>
+
+      <dl class="facts">
+        {%- for f in d.about.facts %}
+        <div class="fact">
+          <dt>{{ f.label }}</dt>
+          <dd>{{ f.value }}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 经历 -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.experience.title }}</h2>
+      <p class="section-subtitle">{{ d.experience.subtitle }}</p>
+    </header>
+
+    {%- if d.experience.work.size > 0 %}
+    <h3 class="sub-heading">{{ d.experience.work_title }}</h3>
+    <ol class="timeline">
+      {%- for item in d.experience.work %}
+      <li class="timeline-item">
+        <div class="timeline-period">{{ item.period }}</div>
+        <div class="timeline-body">
+          <h4 class="timeline-role">
+            {{ item.role }}
+            {%- if item.org %}<span class="timeline-org">@ {{ item.org }}</span>{% endif %}
+          </h4>
+          {%- if item.location %}
+          <p class="timeline-location">{{ item.location }}</p>
+          {%- endif %}
+          {%- if item.summary %}
+          <p class="timeline-summary">{{ item.summary }}</p>
+          {%- endif %}
+          {%- if item.highlights.size > 0 %}
+          <ul class="timeline-highlights">
+            {%- for h in item.highlights %}
+            <li>{{ h }}</li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+          {%- if item.tags.size > 0 %}
+          <p class="tag-row">
+            {%- for t in item.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+          </p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- endif %}
+
+    {%- if d.experience.education.size > 0 %}
+    <h3 class="sub-heading">{{ d.experience.education_title }}</h3>
+    <ol class="timeline timeline-compact">
+      {%- for item in d.experience.education %}
+      <li class="timeline-item">
+        <div class="timeline-period">{{ item.period }}</div>
+        <div class="timeline-body">
+          <h4 class="timeline-role">
+            {{ item.role }}
+            {%- if item.org %}<span class="timeline-org">@ {{ item.org }}</span>{% endif %}
+          </h4>
+          {%- if item.location %}
+          <p class="timeline-location">{{ item.location }}</p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- endif %}
+  </div>
+</section>
+
+<!-- 技能 -->
+<section class="section" id="skills">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.skills.title }}</h2>
+      <p class="section-subtitle">{{ d.skills.subtitle }}</p>
+    </header>
+
+    <div class="skills-grid">
+      {%- for g in d.skills.groups %}
+      <div class="skill-group">
+        <h3 class="skill-group-name">{{ g.name }}</h3>
+        <ul class="tag-row">
+          {%- for i in g.items %}<li class="tag">{{ i }}</li>{% endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 项目 -->
+<section class="section section-alt" id="projects">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.projects.title }}</h2>
+      <p class="section-subtitle">{{ d.projects.subtitle }}</p>
+    </header>
+
+    <div class="project-grid">
+      {%- for p in d.projects.items %}
+      <article class="card project-card">
+        <h3 class="card-title">{{ p.name }}</h3>
+        <p class="card-desc">{{ p.description }}</p>
+        {%- if p.tech.size > 0 %}
+        <ul class="tag-row">
+          {%- for t in p.tech %}<li class="tag">{{ t }}</li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if p.url %}
+        <a class="card-link" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">
+          {{ p.link_label }}<span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 文章（最新 3 篇） -->
+<section class="section" id="blog">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.blog.title }}</h2>
+      <p class="section-subtitle">{{ d.blog.subtitle }}</p>
+    </header>
+
+    {% include post-list.html limit=3 %}
+
+    <p class="section-more">
+      <a class="btn btn-ghost" href="{{ d.blog_url | relative_url }}">{{ d.blog.more }}</a>
+    </p>
+  </div>
+</section>
+
+<!-- 联系方式 -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">{{ d.contact.title }}</h2>
+      <p class="section-subtitle">{{ d.contact.subtitle }}</p>
+    </header>
+
+    <ul class="contact-list">
+      {%- for c in d.contact.items %}
+      <li class="contact-item">
+        <span class="contact-label">{{ c.label }}</span>
+        {%- if c.url %}
+        {%- if c.url contains 'mailto:' -%}
+        <a class="contact-value" href="{{ c.url }}">{{ c.value }}</a>
+        {%- else -%}
+        <a class="contact-value" href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.value }}</a>
+        {%- endif -%}
+        {%- else %}
+        <span class="contact-value">{{ c.value }}</span>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+
+    {%- if d.contact.note %}
+    <p class="contact-note">{{ d.contact.note }}</p>
+    {%- endif %}
+  </div>
+</section>

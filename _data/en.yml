@@ -1,0 +1,149 @@
+# ==========================================================
+# English content — placeholders, replace with your real info
+# Keep the structure in sync with _data/zh.yml
+# ==========================================================
+html_lang: en
+home_url: "/en/"
+blog_url: "/en/blog/"
+site_title: "Zhang San · Personal Site"
+site_description: "Zhang San's personal site and blog: about me, my experience, projects and writing."
+date_format: "%B %d, %Y"
+
+nav:
+  - { key: "about", label: "About" }
+  - { key: "experience", label: "Experience" }
+  - { key: "projects", label: "Projects" }
+  - { key: "blog", label: "Writing" }
+  - { key: "contact", label: "Contact" }
+
+lang_switch:
+  label: "中文"
+  url: "/"
+  aria: "Switch to the Chinese version"
+
+ui:
+  theme_toggle: "Toggle dark / light theme"
+  menu_toggle: "Open navigation menu"
+  back_to_top: "Back to top"
+  skip_to_content: "Skip to main content"
+
+not_found:
+  title: "Page not found"
+  text: "The page you are looking for may have moved or been removed."
+  back: "Back to home"
+
+hero:
+  greeting: "Hi, I'm"
+  name: "Zhang San"
+  role: "Backend Engineer · Indie Maker"
+  tagline: "Ten years of writing code, and I still enjoy making complex things simple. Outside of work I tinker with open source, write about what I learn, and take photos now and then."
+  location: "Hangzhou, China"
+  avatar: "/assets/images/avatar.svg"
+  avatar_alt: "Portrait of Zhang San"
+  primary: { label: "Get in touch", url: "#contact" }
+  secondary: { label: "Read the blog", url: "/en/blog/" }
+  social:
+    - { label: "GitHub", url: "https://github.com/weilexia" }
+    - { label: "Email", url: "mailto:hello@example.com" }
+    - { label: "Juejin", url: "https://juejin.cn/" }
+    - { label: "LinkedIn", url: "https://www.linkedin.com/" }
+
+about:
+  title: "About Me"
+  subtitle: "I write code, and I write words"
+  paragraphs:
+    - "Hello, I'm Zhang San, a backend engineer with 6 years of experience, currently based in Hangzhou. I mostly work on distributed services and data platforms, and I like solving complex problems in simple, maintainable ways."
+    - "Outside of work I contribute to open source, turn the pitfalls I hit into blog posts, and go hiking or shooting photos on weekends. This site is where all of that lives."
+  facts:
+    - { label: "Location", value: "Hangzhou, China" }
+    - { label: "Experience", value: "6 years" }
+    - { label: "Focus", value: "Distributed systems / Data engineering / Developer tools" }
+    - { label: "Languages", value: "Chinese / English" }
+
+experience:
+  title: "Experience"
+  subtitle: "Work and education"
+  work_title: "Work"
+  education_title: "Education"
+  work:
+    - period: "Mar 2023 — Present"
+      role: "Senior Backend Engineer"
+      org: "Example Technology Co., Ltd."
+      location: "Hangzhou"
+      summary: "Service governance and performance optimization for the core transaction pipeline."
+      highlights:
+        - "Led the order service rewrite, cutting P99 latency from 480ms to 120ms."
+        - "Built a Kubernetes-based multi-environment release pipeline, reducing deploy time by ~60%."
+      tags: ["Java", "Spring Boot", "Kubernetes", "MySQL"]
+    - period: "Jul 2020 — Feb 2023"
+      role: "Backend Developer"
+      org: "Example Network Technology Co., Ltd."
+      location: "Shanghai"
+      summary: "Built the data platform, owning real-time ingestion and query services."
+      highlights:
+        - "Designed and shipped the real-time ingestion pipeline, scaling to hundreds of millions of messages per day."
+        - "Reworked the query service caching layer, reducing hot-query response time by 45%."
+      tags: ["Go", "Kafka", "ClickHouse", "Redis"]
+  education:
+    - period: "Sep 2016 — Jun 2020"
+      role: "B.Sc. in Computer Science and Technology"
+      org: "Example University"
+      location: "Hangzhou"
+
+skills:
+  title: "Skills"
+  subtitle: "Tools and technologies I use every day"
+  groups:
+    - name: "Backend"
+      items: ["Java", "Spring Boot", "Go", "Python"]
+    - name: "Data"
+      items: ["MySQL", "Redis", "Kafka", "ClickHouse"]
+    - name: "Infrastructure"
+      items: ["Docker", "Kubernetes", "Linux", "GitHub Actions"]
+    - name: "Frontend"
+      items: ["HTML / CSS", "JavaScript", "React"]
+
+projects:
+  title: "Projects"
+  subtitle: "Things I built or am building"
+  items:
+    - name: "Personal Blog"
+      description: "The site you are looking at: a bilingual personal homepage and blog built with Jekyll, hosted on GitHub Pages with no build server."
+      tech: ["Jekyll", "Liquid", "CSS"]
+      url: "https://github.com/weilexia/Personal-Blog"
+      link_label: "Source code"
+    - name: "LiteTask"
+      description: "A minimal command-line task manager with natural language parsing and local data sync."
+      tech: ["Go", "SQLite"]
+      url: "https://github.com/weilexia"
+      link_label: "GitHub"
+    - name: "DataBoard"
+      description: "A lightweight dashboard for small teams — configure and go, with support for multiple data sources."
+      tech: ["React", "TypeScript", "ClickHouse"]
+      url: "https://github.com/weilexia"
+      link_label: "GitHub"
+
+blog:
+  title: "Writing"
+  subtitle: "Technical notes, postmortems and the occasional essay"
+  more: "View all posts"
+  list_title: "All posts"
+  empty: "No posts yet."
+  read_more: "Read more"
+  back: "Back to all posts"
+  tags_label: "Tags"
+  other_lang: "This post is also available in Chinese"
+
+contact:
+  title: "Contact"
+  subtitle: "Got an idea, a collaboration in mind, or just want to say hi? Feel free to reach out."
+  items:
+    - { label: "Email", value: "hello@example.com", url: "mailto:hello@example.com" }
+    - { label: "GitHub", value: "github.com/weilexia", url: "https://github.com/weilexia" }
+    - { label: "WeChat", value: "your_wechat_id" }
+  note: "I usually reply to emails within 24 hours."
+
+footer:
+  statement: "All content on this site is original. Please credit the source when reposting."
+  built_with: "Built with Jekyll · Hosted on GitHub Pages"
+  copyright: "© 2026 Zhang San"
